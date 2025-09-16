@@ -1,0 +1,10 @@
+.parrafo {
+  color: black;
+  font-size: 18px;
+}
+
+.resaltado {
+  color: red;
+  font-size: 22px;
+  font-weight: bold;
+}
